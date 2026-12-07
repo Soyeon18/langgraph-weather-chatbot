@@ -1,0 +1,32 @@
+.venv/
+node_modules/
+.vercel/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+
+# Editor, OS and tool by-products
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Local links created by `streamlit skills`
+**/.agents/skills/developing-with-streamlit
+**/.claude/skills/developing-with-streamlit
+
+# Copies of env files (for example ".env copy.example") can hold real keys
+.env *
+**/.env *

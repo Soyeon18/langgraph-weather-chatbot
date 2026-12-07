@@ -1,0 +1,18 @@
+[project]
+name = "langgraph-weather-chatbot"
+version = "0.1.0"
+requires-python = "~=3.12.0"
+# Vercel reads this list. Keep the same versions in requirements.txt for local practice.
+dependencies = [
+    "langgraph==1.2.25",
+    "langchain-core==1.8.5",
+    "langchain-anthropic==1.7.13",
+    "anthropic==2.15.0",
+    "langsmith==0.16.3",
+    "python-dotenv==1.2.4",
+    "streamlit==1.62.0",
+    "websockets==16.1.1",
+]
+
+[tool.vercel]
+entrypoint = "vercel_app:app"
